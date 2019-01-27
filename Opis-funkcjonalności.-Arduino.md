@@ -232,7 +232,8 @@ Dzięki tej skomplikowanej instrukcji, diody zaświecą się po kolei po czym po
 
 Arduino Uno, Sensor światła:
 
-Rys. 5. Połączenie fotorezystora z Arduino
+Rys. Połączenie fotorezystora z Arduino
+
 <img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image7.png">
 
 Zasilanie podłączone zostało do nóżki fotorezystora. Do drugiej nóżka podpięto rezystor 10ohm, a wyjście poprowadzono do masy (GND) oraz wejścia analogowego A0.
