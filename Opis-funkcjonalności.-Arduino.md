@@ -4,8 +4,9 @@
 
 Arduino w tym projekcie będzie odgrywało rolę pada do konsoli. Do realizacji tej części posłużyły nam trzy przyciski podłączone do płytki
 
-Rys. 3. Połączenie przycisków z Arduino
-![Uklad]()
+Rys. Połączenie przycisków z Arduino
+
+<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image5.png">
 
 Jak widać powyżej, przyciski są podłączone za pomocą przewodów czerwonych wychodzących z cyfrowych pinów 2, 3 i 4, zaś niebieskie odprowadzają napięcie do masy (GND). Wciśnięcie przycisku tworzy przerwanie obwodu. 
 
@@ -139,8 +140,10 @@ Jeśli chodzi o nadanie komunikatu to służy do tego jedna linia kodu ”Serial
 
 Poza przyciskami umieszczone zostały również diody oraz czujnik natężenia światła. Skupmy się pierwej na diodach.
 
-Rys. 4. Połączenie przycisków z Arduino
-![Uklad]()
+Rys. Połączenie ledów z Arduino
+
+<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image11.png" >
+
 
 Diody dodatkowo wymagają podłączenia oporników przed powrotem do masy. W tym module użyto rezystory o mocy 330ohm. Zasilanie poszczególnych diod wychodzi z cyfrowych pinów 5, 6 i 7, podłączonych kolejno do zielonej, żółtej i czerwonej diody.
 
