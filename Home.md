@@ -1,5 +1,7 @@
 <div align="center">
+
 # Welcome to the Space-Invaders wiki
+
 Podana dokumentacja, jest sprawozdaniam, doklejanym do projektu robionego w ramkach studjów.
 </div>
 
