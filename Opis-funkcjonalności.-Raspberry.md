@@ -175,7 +175,7 @@ Na koniec zostaje wysłana wiadomość ”p-” wywołująca pomiar natężenia 
 Dla automatyzacji, przy zamknięciu gry, z wykorzystaniem xdotool zamykamy drugi terminal (tam gdzie była gra), a następnie aktywowany zostanie terminal pierwszy, do którego wpisane zostanie 0. Zakończy to cały program. 
 
 
-```Raspberry Pi
+```Python
 def readTemp():
    global _PROCESS
    global _LISTENING
