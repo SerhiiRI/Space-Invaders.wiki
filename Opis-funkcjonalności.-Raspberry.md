@@ -29,8 +29,9 @@ Na początek wywołane zostanie nowe okno terminala, i za pomocą narzędzi ”x
 Kolejne polecenia konfigurują piny odpowiedzialne za włączanie wiatraka. Podczas nadania napięcia na GPIO 21, tranzystor npn przełączy odprowadzenie napięcia ze źródła 5V tym samym zamykając obwód i uruchamiając wiatrak. 
 
 
-Rys. 6. Podłączenie wiatraka do RPi
-![uklad]()
+Rys. Podłączenie wiatraka do RPi
+
+<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image3.png">
 
 
 Aplikacja działa wielowątkowo by spełniać nadane wymagania, dlatego też funkcja odpowiadająca za odczytanie serial portu jak i ta odświeżająca stan diod oraz LCD działają po wywołaniu ich z pomocą poleceń ThreadPool z biblioteki Threading.
@@ -38,8 +39,9 @@ Aplikacja działa wielowątkowo by spełniać nadane wymagania, dlatego też fun
 Sam LCD korzysta z biblioteki AdaFruit_CharLCD, która wymaga jedynie wskazanie, które piny do czego są podłączone. Funkcja ”.message” przyjmuje wartość tekstową, później wyświetlaną na wyświetlaczu.
 
 
-Rys. 7. Podłączenie LCD
-![uklad]()
+Rys. Podłączenie LCD
+
+<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image16.png">
 
 ```Python
 # Raspberry Pi pin configuration:
