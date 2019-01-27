@@ -48,7 +48,7 @@ Główną działalnością tej części kodu jest zbierania (ustawienia) danych 
   - (counter, animSTG, cospi) - liczniki dla odliczania np Animacji czy zdarzenia
   - (track, down) - liczniki dla wyznaczeń miejsca polożenia statków w terminalu. Pola potrzebne do obliczeń
 
-![schemat]()
+<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image2.png">
 
 ### Główna pętla
 **mainLoop** - główna pętla zmiany stanów, czyli sama gra. W pierwszej kolei ta pobiera i rozlicza, czy robi krokową decyzje o tym w jakim miejscu muszą znajdować się statki kosmiczne. funkcja mainLoop przedstawia sobą zbiór zmian dla poszczególnych komponentów gry, oraz natychmiastowe renderowania i obsługę ich. 
@@ -69,18 +69,18 @@ Ship (
 mainLoop, pobierając poszczególne argumenty, najpierw definiuje i zmienia pod trwały cykl pętli własnej stan pól loopSetting. Wewnętrzne zmiany zapisane do lokalnych zmiennych, później po liczeniu zwróconych, lub inaczej powiedzieć “wpakowanych” nadal do funkcji dla wywoływania kolejnej iteracji lub przekazania innym funkcjom.
 Mimo logiki, jak np. strzały z broni, czy wyliczania trajektorii przesunięcia wróżych statków, funkcja wykonuje pobierania klawisza od gracza nie zatrzymując przy tym pętli
 
-![schemat]()
+<img width=800 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image8.png">
 
 Problem zatrzymania pętli w punkcie pobierania symbolu z klawiatury stal prawie głównym momentem o decyzji wybrania architekturnej modeli programu. Ten problem rozwiązywała funkcja hReady, modułu System.IO, która dopytywała o gotowości standardowego strumienia stdin. Dla kontroli pobierania symbolów sterowalnych z klawiatury, była stworzona funkcja ifReadyDo. Która zależnie od pustości (czyli wskazówki System.IO.hReady) odsyłała obróconego w Maybe monade pobranego przez użytkownika, symbol. 
 
-![schemat]()
+<img width=800 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image20.png">
 
 keyboardController(wywolana w pętli mainLoop) - funkcja, jaką argumenty, przyjmuje rozmiar okna w konstruktorze danych Vector.Dimension, symbol, statek gracza(Ships.Ship). Ogólnym przeznaczeniem jest wybór, oraz kontrola(wewnętrzna funkcja inSection), która sprawdza czy jest statek w polu pierwszego argumentu, czyli rozmiaru okna, oraz przesuwa statek o miejsce według kontroli z boku użytkownika.
 Po wykonywaniu działań nad statkami, zaczyna się renderowania głównych elementów. Takich jak statek gracza oraz wróże statki, razem ze strzałami. Również w zbiór funkcyj które wykonują odrysowania komponentów, działają funkcji które wykonują czyszczenia powierzchni terminalu w odpowiednich miejscach z celu zaoszczędzania potrzebnych na to dzialania zasobów.
 Wszystkie te funkcję są przeliczone w importowanym z początku pliku main.hs.
 Po ukończeniu działalności, mainLoop zapisuje aktualizowane dane Setting czy LoopSetting dla dalniejszych iteracyj i też podejmuje decyzje o tym co dalej wykonywać, decydując o stanach listy przeciwników oraz stanie gracza.
 
-![schemat]()
+<img width=800 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image6.png">
 
 **Lista funkcyj głównego modułu(main):**
 - finishGame
