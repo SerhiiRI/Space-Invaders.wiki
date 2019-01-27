@@ -48,7 +48,7 @@ Główną działalnością tej części kodu jest zbierania (ustawienia) danych 
   - (counter, animSTG, cospi) - liczniki dla odliczania np Animacji czy zdarzenia
   - (track, down) - liczniki dla wyznaczeń miejsca polożenia statków w terminalu. Pola potrzebne do obliczeń
 
-<img width=300 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image2.png">
+<img width=800 src="https://github.com/SerhiiRI/Space-Invaders/blob/master/images/image2.png">
 
 ### Główna pętla
 **mainLoop** - główna pętla zmiany stanów, czyli sama gra. W pierwszej kolei ta pobiera i rozlicza, czy robi krokową decyzje o tym w jakim miejscu muszą znajdować się statki kosmiczne. funkcja mainLoop przedstawia sobą zbiór zmian dla poszczególnych komponentów gry, oraz natychmiastowe renderowania i obsługę ich. 
